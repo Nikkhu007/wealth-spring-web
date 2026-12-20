@@ -2,7 +2,7 @@
 
 The web side of WealthSpring: a Next.js landing site plus signup, login, a dashboard and a five-step KYC wizard.
 
-**Live:** not currently hosted.
+**Live:** https://wealthspring-web.vercel.app
 
 ## Stack
 
